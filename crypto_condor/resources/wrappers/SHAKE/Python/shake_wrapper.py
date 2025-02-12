@@ -1,14 +1,11 @@
 """Wrapper template for SHAKE implementations."""
 
 
-def shake(data: bytes, output_length: int) -> bytes:
-    """Wrapper function for a SHAKE implementation.
+def CC_SHAKE_128_digest(data: bytes, output_length: int) -> bytes:
+    """Hashes with SHAKE128."""
+    raise NotImplementedError()
 
-    Args:
-        data: The input data.
-        output_length: The length of the digest in bytes.
 
-    Return:
-        The digest.
-    """
-    pass
+def CC_SHAKE_256_digest(data: bytes, output_length: int) -> bytes:
+    """Hashes with SHAKE256."""
+    raise NotImplementedError()
